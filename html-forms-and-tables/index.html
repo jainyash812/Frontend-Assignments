@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Forms and Tables</title>
+  </head>
+  <body>
+    <h1>Famous Indian Street Food</h1>
+    <table border="1" cellpadding="8">
+      <thead>
+        <tr>
+          <th>Dish</th>
+          <th>City</th>
+          <th>Taste</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Vada Pav</td>
+          <td>Mumbai</td>
+          <td>Spicy</td>
+        </tr>
+        <tr>
+          <td>Chole Bhature</td>
+          <td>Delhi</td>
+          <td>Tangy & spicy</td>
+        </tr>
+        <tr>
+          <td>Kachori</td>
+          <td>Jaipur</td>
+          <td>Crispy</td>
+        </tr>
+        <tr>
+          <td>Jalebi</td>
+          <td>Indore</td>
+          <td>Sweet</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Places to Visit in India</h2>
+    <ul>
+      <li>Taj Mahal, Agra</li>
+      <li>Golden Temple, Amritsar</li>
+      <li>Ladakh</li>
+    </ul>
+
+    <h2>Making Masala Chai</h2>
+    <ol>
+      <li>Crush ginger and 2 elaichi.</li>
+      <li>Boil water with the crushed ginger and elaichi, then add chai patti and stir it for 2 minutes.</li>
+      <li>Add milk and sugar, let it rise twice, then strain and serve in cups.</li>
+    </ol>
+
+    <h2>Registration Form</h2>
+    <form>
+      <p>
+        <label for="name">Name:</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          minlength="3"
+          maxlength="50"
+          required
+        />
+      </p>
+
+      <p>
+        <label for="email">Email:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="rahul.sharma@gmail.com"
+          required
+        />
+      </p>
+
+      <p>
+        <label for="gender">Gender:</label>
+        <label><input type="radio" name="gender" value="male" required /> Male</label>
+        <label><input type="radio" name="gender" value="female" /> Female</label>
+        <label><input type="radio" name="gender" value="other" /> Other</label>
+      </p>
+
+      <p>
+        <label for="age">Age range:</label>
+        <select id="age" name="age" required>
+          <option value="">-- Select --</option>
+          <option value="18-24">18-24</option>
+          <option value="25-34">25-34</option>
+          <option value="35-44">35-44</option>
+          <option value="45+">45+</option>
+        </select>
+      </p>
+
+      <p>
+        <label>
+          <input type="checkbox" name="newsletter" /> 
+          Subscribe to newsletter
+        </label
+        >
+      </p>
+
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
