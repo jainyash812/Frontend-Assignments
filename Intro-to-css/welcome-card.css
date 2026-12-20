@@ -1,0 +1,28 @@
+.options {
+  list-style: none;
+  text-align: left;
+}
+
+.option {
+  height: 38px;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+.option span:first-child {
+  margin-right: 10px;
+}
+
+.option .arrow {
+  float: right;
+  color: var(--muted);
+}
+
+.option.active,
+.option:hover {
+  background: var(--field);
+}

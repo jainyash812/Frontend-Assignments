@@ -1,0 +1,45 @@
+.card-field {
+  height: 44px;
+  padding: 6px;
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  color: var(--muted);
+}
+.card-field:focus-within {
+  border-color: var(--purple);
+  box-shadow: 0 0 0 3px var(--purple-glow);
+}
+.card-field input {
+  min-width: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  outline: none;
+  color: var(--text);
+  caret-color: var(--purple);
+  font: inherit;
+  font-size: 13px;
+}
+.card-field input::placeholder {
+  color: var(--muted);
+}
+.card-field .number {
+  text-align: left;
+}
+.card-field .expiry {
+  width: 52px;
+  text-align: right;
+}
+.card-field .cvc {
+  width: 34px;
+  text-align: right;
+}
+.secure {
+  margin-top: 20px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.secure span {
+  color: var(--green);
+}
