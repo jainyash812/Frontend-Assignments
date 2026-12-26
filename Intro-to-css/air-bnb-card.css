@@ -1,0 +1,37 @@
+.air-bnb-card {
+  width: 250px;
+  margin: 100px auto;
+}
+
+.air-card-image-icon {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.air-bnb-card-content {
+  margin-top: 10px;
+}
+
+.overlay {
+    position: relative;
+}
+.favourite-header{
+    position: absolute;
+    top: 10px;
+    padding: 0 10px;
+}
+
+.badge {
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  color: black;
+}
+
+.heart {
+  margin-left: 70px;
+  font-size: 30px;
+  color: white;
+}
