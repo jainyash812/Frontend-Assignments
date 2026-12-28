@@ -4,11 +4,16 @@ body {
   box-sizing: border-box;
 }
 
+.css-animation-class {
+  display: flex;
+}
+
 .bouncing-ball-container {
-  height: 50vh;
-  border-bottom: 1px solid black;
+  height: calc(49vh - 30px);
+  border-bottom: 10px solid black;
   padding: 10px;
   background: yellow;
+  flex: 1;
 }
 .ball-area {
   height: 280px;
@@ -42,7 +47,13 @@ body {
   }
 }
 
-
+.loader-container,
+.button-container {
+  height: calc(49vh - 30px);
+  padding: 10px;
+  border-bottom: 10px solid black;
+  border-left: 10px solid black;
+}
 .animated-btn {
   display: block;
   margin: 60px auto;
@@ -53,14 +64,42 @@ body {
   color: white;
   font-size: 16px;
   cursor: pointer;
-  transition: transform 0.3s ease,
+  transition: transform 0.3s ease;
 }
 
 .animated-btn:hover {
   transform: scale(1.05);
-  background: #0f07a0;
+  background: #961e82;
 }
 
 .animated-btn:active {
   transform: scale(0.97);
+}
+
+.loader {
+  width: 60px;
+  height: 60px;
+  margin: 60px auto;
+  border: 6px solid #e5e7eb;
+  border-top-color: #4cc70a;
+  border-radius: 50%;
+  animation:
+    spin 1s linear infinite,
+    fade 1.5s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fade {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
 }
