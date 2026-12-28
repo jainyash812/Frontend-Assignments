@@ -41,3 +41,26 @@ body {
     transform: translateY(0) scale(1, 1);
   }
 }
+
+
+.animated-btn {
+  display: block;
+  margin: 60px auto;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 10px;
+  background: #6366f1;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.3s ease,
+}
+
+.animated-btn:hover {
+  transform: scale(1.05);
+  background: #0f07a0;
+}
+
+.animated-btn:active {
+  transform: scale(0.97);
+}
