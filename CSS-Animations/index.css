@@ -1,0 +1,43 @@
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.bouncing-ball-container {
+  height: 50vh;
+  border-bottom: 1px solid black;
+  padding: 10px;
+  background: yellow;
+}
+.ball-area {
+  height: 280px;
+}
+
+.ball {
+  background: red;
+  width: 40px;
+  height: 40px;
+  margin: 0 auto;
+  border-radius: 50%;
+  animation-name: bounceBall;
+  animation-duration: 1s;
+  animation-delay: 0.5s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+}
+
+@keyframes bounceBall {
+  0% {
+    transform: translateY(0) scale(1, 1);
+    animation-timing-function: ease-in;
+  }
+  50% {
+    transform: translateY(280px) scale(1.2, 1);
+    animation-timing-function: ease-out;
+  }
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
